@@ -47,6 +47,7 @@ render a real PNG one-pager. GitHub access is through the GitHub connector on `M
   1. Take the newest `playwright-*-poc` repo that has no `docs/one-pager.png`.
   2. Render a 1080×1350 PNG explainer from HTML/CSS with headless Chrome: what it is, why it matters, a short real code snippet from the repo, how to adopt in 3 steps, repo URL + QR code, footer `Join the network → humanevolution.online`.
   3. Commit `docs/one-pager.png` and `docs/LINKEDIN_POST.md` (English, 120–180 words, repo link, `Join the network → https://humanevolution.online`, hashtags incl. `#Playwright #QA #HumanEvolution`) and embed the image in the README.
+     - *Binary upload:* the GitHub connector only writes text, and the box's `gh` login is a different account without push rights. So the job pushes `docs/one-pager.png.b64` (base64) together with `.github/workflows/decode-binary-assets.yml`; that workflow decodes it to the real `docs/one-pager.png` and removes the `.b64` (verified byte-identical, SHA-256, on playwright-visual-poc).
   4. Publish to LinkedIn through **Buffer** when the Buffer connector is connected; otherwise hand the post + image to Eduardo to publish by hand.
   5. Update `RUNS.md` (one-pager + post status).
 
