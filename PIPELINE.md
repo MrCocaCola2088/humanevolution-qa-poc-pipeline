@@ -1,5 +1,7 @@
 # Pipeline Detail – Daily Report → Implement → One-Pager
 
+> **Implementation status:** Stage 0 + A are implemented by the Grok Bot routine `QA POC · Job A: implement POC repo` (weekdays ~10:00 America/Buenos_Aires) and Stage B by `QA POC · Job B: one-pager + post` (weekdays ~14:00). Details in [`AUTOMATIONS.md`](AUTOMATIONS.md); run history in [`RUNS.md`](RUNS.md).
+
 ## Stage 0 – Daily Report / Selector (the adapted "daily report")
 
 Original daily report becomes a short, structured **implementation brief**.
